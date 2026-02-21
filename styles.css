@@ -1,0 +1,527 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #efefef;
+  color: #1f1f1f;
+  --hero-width: min(1320px, calc(100vw - 40px));
+  background-repeat: no-repeat;
+  background-position: center 20px;
+  background-size: var(--hero-width) 380px;
+}
+
+body#home {
+  background-image: url("images/cliff_ocean.jpg");
+}
+
+body#cliffs {
+  background-image: url("images/forest_cliff.jpg");
+}
+
+body#activities {
+  background-image: url("images/runfly.jpg");
+}
+
+body#contact {
+  background-image: url("images/cliff_rock.jpg");
+}
+
+.site-shell {
+  width: min(1320px, calc(100% - 40px));
+  margin: 20px auto 32px;
+}
+
+.gc-navbar {
+  padding: 0;
+  min-height: 104px;
+  background-color: rgba(38, 41, 61, 0.7);
+  z-index: 1030;
+}
+
+.gc-brand {
+  padding: 0.85rem 1.35rem;
+}
+
+.gc-brand img {
+  display: block;
+  width: 125px;
+  height: auto;
+}
+
+.gc-navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: none;
+}
+
+.gc-navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.gc-navbar .navbar-collapse {
+  background: transparent;
+}
+
+.gc-menu {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.gc-menu .nav-item {
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.gc-menu .nav-link {
+  min-width: 134px;
+  padding: 2.45rem 1.55rem;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+}
+
+.gc-menu .nav-link:hover,
+.gc-menu .nav-link:focus {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.gc-menu .nav-link.active {
+  color: #fff;
+  background-color: #9ed034;
+}
+
+.site-hero {
+  min-height: 285px;
+}
+
+.site-main {
+  padding: 2.75rem 4.8rem 1rem;
+}
+
+.page-title {
+  color: #9ed034;
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+.site-main p {
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.home-main .page-title {
+  font-size: clamp(2.4rem, 5.2vw, 4rem);
+  margin-bottom: 2.5rem;
+}
+
+.home-panels .panel-card {
+  background-color: #fff;
+  border: 1px solid #d4d4d4;
+  min-height: 420px;
+  padding: 2.1rem 1.8rem;
+}
+
+.home-panels .panel-card h2 {
+  text-align: center;
+  font-size: clamp(2rem, 3.3vw, 3.2rem);
+  margin-bottom: 1.5rem;
+}
+
+.home-panels .panel-card p {
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.cliffs-main .page-title,
+.activities-main .page-title,
+.contact-main .page-title {
+  font-size: clamp(2.25rem, 4.3vw, 3.5rem);
+}
+
+.cliffs-main p,
+.activities-main p,
+.contact-main p {
+  margin-bottom: 1.8rem;
+}
+
+.cliff-card h2 {
+  margin: 0;
+  padding: 0.65rem 1rem;
+  background-color: #852b1b;
+  color: #fff;
+  text-align: center;
+  font-weight: 500;
+  font-size: clamp(2.1rem, 3vw, 3rem);
+}
+
+.cliff-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.activities-table {
+  width: 100%;
+  margin: 2.4rem auto 0 auto;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background-color: #eeffe6;
+}
+
+.activities-table caption {
+  caption-side: top;
+  background: #852b1b;
+  color: #fff;
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 0.4rem 0;
+}
+
+.activities-table thead {
+  background: #bde1ff;
+}
+
+.activities-table th,
+.activities-table td {
+  border: 1px solid rgba(133, 43, 27, 0.45);
+  text-align: center;
+  vertical-align: middle;
+  padding: 0.95rem 0.75rem;
+  font-size: 1.05rem;
+}
+
+.activities-table thead th:first-child {
+  background: #4977d1;
+  color: #fff;
+}
+
+.activities-table tbody td:first-child {
+  background: #bde1ff;
+  font-weight: 700;
+}
+
+.contactinfo {
+  margin: 0 0 1.9rem 0;
+}
+
+.contactline {
+  margin-bottom: 1rem;
+}
+
+.contactline span {
+  display: block;
+}
+
+.contactline span:first-child {
+  font-size: clamp(2rem, 3.1vw, 3rem);
+  margin-bottom: 0.25rem;
+}
+
+.contactline span:last-child {
+  font-size: 1.15rem;
+}
+
+.contact-form {
+  margin: 1.8rem 0 0 0;
+  padding: 1.35rem 1.5rem 1.75rem;
+  border: 2px solid #9ed034;
+  background-color: transparent;
+}
+
+.contact-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.contact-form legend {
+  margin-bottom: 1rem;
+  color: #4977d1;
+  text-transform: uppercase;
+  font-size: clamp(1.75rem, 3vw, 2.65rem);
+  font-weight: 700;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.textbox input,
+.selectmenu select,
+.commentbox textarea {
+  width: min(560px, 100%);
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #cecece;
+  background-color: #f6f6f6;
+  font-size: 0.95rem;
+  margin-bottom: 0.85rem;
+}
+
+.commentbox textarea {
+  min-height: 110px;
+  resize: none;
+}
+
+.radios {
+  margin-bottom: 1rem;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 1.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.radio-option input {
+  margin-right: 0.4rem;
+}
+
+#randomcode {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.2rem 0 1.1rem;
+  flex-wrap: wrap;
+}
+
+#codeentered {
+  width: 170px;
+  padding: 0.45rem 0.5rem;
+  border: 1px solid #9b9b9b;
+  font-size: 0.9rem;
+  background-color: #fff;
+}
+
+#codes {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  min-width: 86px;
+  text-align: center;
+  font-size: 0.9rem;
+  background-color: #dadada;
+  color: #2f2f2f;
+}
+
+.contact-form .button {
+  margin-top: 0.35rem;
+  width: min(560px, 100%);
+  text-align: center;
+}
+
+.contact-form #submit {
+  min-width: 170px;
+  border-color: transparent;
+}
+
+.partners-section {
+  margin-top: 2.8rem;
+  background-color: #4288c3;
+  padding: 1.55rem 1.1rem;
+}
+
+#partners {
+  margin: 0;
+}
+
+#partners .partner {
+  display: flex;
+  justify-content: center;
+}
+
+.partner-badge {
+  width: 122px;
+  height: 122px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem;
+}
+
+.partner-badge img {
+  width: 86px;
+  height: 86px;
+  object-fit: contain;
+}
+
+.site-footer {
+  margin-bottom: 0.9rem;
+}
+
+#nondisclaimer {
+  background-color: #dff0b2;
+  padding: 1rem 1.55rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+#nondisclaimer .copy {
+  font-size: 1rem;
+}
+
+#nondisclaimer .social {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+#nondisclaimer .social .fa {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #fff;
+  text-align: center;
+  line-height: 30px;
+  text-decoration: none;
+}
+
+#nondisclaimer .social .fa-facebook {
+  background-color: #2f5799;
+}
+
+#nondisclaimer .social .fa-instagram {
+  background-color: #145f8d;
+}
+
+#nondisclaimer .social .fa-twitter {
+  background-color: #4ca3df;
+}
+
+#disclaimer {
+  margin-top: 2rem;
+  background-color: #dff0b2;
+  padding: 0.9rem 0.85rem;
+}
+
+#disclaimer p {
+  margin: 0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1399.98px) {
+  .site-main {
+    padding-left: 3.25rem;
+    padding-right: 3.25rem;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  body {
+    background-size: var(--hero-width) 430px;
+  }
+
+  .site-main {
+    padding: 2.3rem 2.1rem 1rem;
+  }
+
+  .gc-navbar .container-fluid {
+    position: relative;
+  }
+
+  .gc-navbar .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: clamp(220px, 33vw, 360px);
+    background-color: rgba(38, 41, 61, 0.7);
+  }
+
+  .gc-menu .nav-item {
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .gc-menu .nav-link {
+    min-width: 0;
+    padding: 1.85rem 1.35rem;
+  }
+
+  .home-panels .panel-card {
+    min-height: 320px;
+  }
+
+  .home-panels .panel-card p {
+    font-size: 1rem;
+  }
+
+  .activities-table th,
+  .activities-table td {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  body {
+    --hero-width: calc(100vw - 20px);
+    background-position: center 10px;
+    background-size: var(--hero-width) 320px;
+  }
+
+  .site-shell {
+    width: calc(100% - 20px);
+    margin: 10px auto 24px;
+  }
+
+  .site-hero {
+    min-height: 210px;
+  }
+
+  .gc-brand {
+    padding-left: 0.9rem;
+  }
+
+  .gc-brand img {
+    width: 112px;
+  }
+
+  .site-main {
+    padding: 1.7rem 0.5rem 1rem;
+  }
+
+  .home-main .page-title {
+    margin-bottom: 1.4rem;
+  }
+
+  .home-panels .panel-card h2 {
+    font-size: clamp(1.8rem, 8vw, 2.5rem);
+  }
+
+  .home-panels .panel-card {
+    padding: 1.55rem 1.15rem;
+  }
+
+  .contact-form {
+    padding: 1rem 0.95rem 1.3rem;
+  }
+
+  #nondisclaimer {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .activities-table caption {
+    font-size: 1.6rem;
+  }
+
+  .activities-table th,
+  .activities-table td {
+    padding: 0.65rem 0.4rem;
+    font-size: 0.9rem;
+  }
+
+  #randomcode {
+    justify-content: center;
+  }
+}
