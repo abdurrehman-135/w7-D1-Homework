@@ -70,58 +70,96 @@
           activities, please refer to the table below:
         </p>
 
-        <table class="activities-table">
-          <caption>
-            Activities at the Cliffs
-          </caption>
-          <thead>
-            <tr>
-              <th>Activity</th>
-              <th>West Cliff</th>
-              <th>North Cliff</th>
-              <th>East Cliff</th>
-              <th>South Cliff</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Hiking</td>
-              <td>College Hikes</td>
-              <td>Family Fun</td>
-              <td>Treasure Trails</td>
-              <td>Canyon Explorer</td>
-            </tr>
-            <tr>
-              <td>Kayak</td>
-              <td>Western Kayak Meetup</td>
-              <td>Not Available</td>
-              <td>Youth Kayaking</td>
-              <td>Kayak Down</td>
-            </tr>
-            <tr>
-              <td>Skydiving</td>
-              <td>Seacliff Diving</td>
-              <td>Sky is the Limit</td>
-              <td>Not Available</td>
-              <td>Sky Diving for Beginners</td>
-            </tr>
-            <tr>
-              <td>Biking</td>
-              <td>Bicycle for One</td>
-              <td>Not Available</td>
-              <td>Bike Meetup Group</td>
-              <td>Not Available</td>
-            </tr>
-            <tr>
-              <td>Camping</td>
-              <td>Youth Camp</td>
-              <td>Rent a Tent</td>
-              <td>Campground Adventure</td>
-              <td>Sunset Camping</td>
-            </tr>
-          </tbody>
-        </table>
+        <div class="table-responsive activities-table-wrap">
+          <table class="activities-table table mb-0">
+            <caption>
+              Activities at the Cliffs
+            </caption>
+            <thead>
+              <tr>
+                <th>Activity</th>
+                <th>West Cliff</th>
+                <th>North Cliff</th>
+                <th>East Cliff</th>
+                <th>South Cliff</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Hiking</td>
+                <td>College Hikes</td>
+                <td>Family Fun</td>
+                <td>Treasure Trails</td>
+                <td>Canyon Explorer</td>
+              </tr>
+              <tr>
+                <td>Kayak</td>
+                <td>Western Kayak Meetup</td>
+                <td>Not Available</td>
+                <td>Youth Kayaking</td>
+                <td>Kayak Down</td>
+              </tr>
+              <tr>
+                <td>Skydiving</td>
+                <td>Seacliff Diving</td>
+                <td>Sky is the Limit</td>
+                <td>Not Available</td>
+                <td>Sky Diving for Beginners</td>
+              </tr>
+              <tr>
+                <td>Biking</td>
+                <td>Bicycle for One</td>
+                <td>Not Available</td>
+                <td>Bike Meetup Group</td>
+                <td>Not Available</td>
+              </tr>
+              <tr>
+                <td>Camping</td>
+                <td>Youth Camp</td>
+                <td>Rent a Tent</td>
+                <td>Campground Adventure</td>
+                <td>Sunset Camping</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </main>
+
+      <div
+        class="modal fade"
+        id="activitiesModal"
+        tabindex="-1"
+        aria-labelledby="activitiesModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="activitiesModalLabel">
+              My Selected Activities to enquire (<span id="selectedCount">0</span>)
+              </h2>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p id="selectedActivitiesMessage" class="mb-2">
+                No activities selected yet.
+              </p>
+              <ul id="selectedActivitiesList" class="activity-modal-list"></ul>
+            </div>
+            <!-- Model footer -->
+            <div class="modal-footer">
+              <!-- Back to Activities button green-->
+              <button type="button" class="btn btn-success" data-bs-dismiss="modal">Back to Activities</button>
+              <!-- Get info button -->
+              <button type="button" class="btn btn-primary" id="getInfoButton">Get Info</button>
+            </div>
+        </div>
+      </div>
 
       <section class="partners-section">
         <ul id="partners" class="list-unstyled row g-4 justify-content-center mb-0"></ul>
@@ -147,6 +185,8 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="Js/site_scripts.js"></script>
+    <script src="Js/activities.js"></script>
   </body>
 </html>
